@@ -1,0 +1,14 @@
+{
+  "name": "sn-cmdb-duplicate-ci-merge",
+  "version": "1.0.0",
+  "description": "Dry-run-first fix script that merges duplicate computer CIs and re-points relationships so none are lost.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/*.js && for f in servicenow/*.js; do node -e \"new Function(require('fs').readFileSync('$f','utf8'))\" || exit 1; done"
+  }
+}
