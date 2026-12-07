@@ -1,0 +1,19 @@
+{
+  "_note": "Synthetic CMDB extract for this portfolio project. No real hosts.",
+  "cis": [
+    { "sys_id": "ci1", "name": "demo-ws-001.corp.example", "serial_number": "SN-1001", "last_discovered": "2026-11-01", "sys_created_on": "2024-01-01" },
+    { "sys_id": "ci2", "name": "DEMO-WS-001", "serial_number": "sn-1001 ", "last_discovered": "2026-11-20", "sys_created_on": "2025-06-01" },
+    { "sys_id": "ci3", "name": "store0042-pos01", "serial_number": "To be filled by O.E.M.", "last_discovered": "2026-10-01", "sys_created_on": "2023-03-01" },
+    { "sys_id": "ci4", "name": "STORE0042-POS01.stores.example", "serial_number": "", "last_discovered": "2026-11-25", "sys_created_on": "2025-09-01" },
+    { "sys_id": "ci5", "name": "demo-ws-002", "serial_number": "SN-2002", "last_discovered": "2026-11-02", "sys_created_on": "2024-02-01" }
+  ],
+  "rels": [
+    { "sys_id": "r1", "parent": "ci1", "child": "app1", "type": "runs_on" },
+    { "sys_id": "r2", "parent": "ci1", "child": "app3", "type": "runs_on" },
+    { "sys_id": "r3", "parent": "ci2", "child": "app1", "type": "runs_on" },
+    { "sys_id": "r4", "parent": "ci2", "child": "app2", "type": "runs_on" },
+    { "sys_id": "r5", "parent": "svc-pay", "child": "ci3", "type": "depends_on" },
+    { "sys_id": "r6", "parent": "svc-pay", "child": "ci4", "type": "depends_on" },
+    { "sys_id": "r7", "parent": "ci1", "child": "app4", "type": "runs_on" }
+  ]
+}
